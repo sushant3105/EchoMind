@@ -1,0 +1,18 @@
+MercilessMarkets/
+├── main.py                  # Entry point for the bot
+├── config/
+│   └── settings.json        # API keys, strategy parameters
+├── core/
+│   ├── data_fetcher.py      # Gets market data via API
+│   ├── signal_engine.py     # Generates buy/sell signals
+│   ├── risk_manager.py      # Capital and SL/TP logic
+│   └── trade_simulator.py   # Paper trade executor
+├── nlp/
+│   ├── sentiment.py         # Sentiment analysis logic
+│   └── sources.py           # Twitter/news scrapers
+├── logs/
+│   ├── trades.csv           # Trade logs
+│   └── errors.log           # Error tracking
+├── tests/
+│   └── test_backtest.py     # Unit tests for backtester
+└── README.md                # Project overview
